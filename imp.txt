@@ -1,0 +1,7 @@
+to install flask type - pip install flask
+to see the version of flask - pip show flask
+to see what kind of application we have in our virtual envionment - pip list
+we need to install below given extension in the VS code for our help
+pylance, python, python debugger and python Environment
+
+---------------------------------------------------------------------------------------
